@@ -1,0 +1,4 @@
+Cluster,Customer_Count,Avg_Recency,Avg_Frequency,Avg_Monetary,Median_Monetary,Customer_Percentage,Total_Revenue,Revenue_Percentage,Segment_Name,Business_Strategy
+0,1320,30.1,9.84,5492.04,2570.5,30.43,7249492.37,81.57,High-Value Customers,Customer Retention and Loyalty Programs
+1,981,255.11,1.39,397.17,290.51,22.61,389626.8,4.38,Inactive / At-Risk Customers,Win-Back Campaigns and Re-engagement Offers
+2,2037,54.7,2.05,612.71,508.8,46.96,1248089.72,14.04,Regular / Moderate-Value Customers,Cross-Selling and Repeat Purchase Incentives
