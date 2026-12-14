@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react'
 import { getOverview, getRevenue, getSegments } from '../services/api'
 
-import StatCard from "../components/Statcard"
+import StatCard from "../components/StatCard"
 
 import SegmentChart from '../charts/SegmentChart'
 import RevenueChart from "../charts/RevenueChart"
