@@ -2,6 +2,8 @@
 
 An end-to-end customer intelligence and segmentation system that leverages RFM analysis and K-Means clustering to identify distinct customer groups, understand purchasing behaviour, analyse revenue contributions, and generate actionable business insights.
 
+**Live Demo: ** https://customer-iq-steel.vercel.app/
+
 ## 1. Project Overview
 
 CustomerIQ is a data-driven customer intelligence and segmentation system developed to analyse historical customer purchasing behaviour and identify meaningful customer segments.
